@@ -31,12 +31,13 @@ A fully functional BitTorrent client built from scratch using Node.js with no th
 
 ## Running the Application
 
-1. Start the server:  node server.js
+1. create 2 folder downloads and uploads 
 
-2. Open your browser and navigate to: http://localhost:3000
+2. Start the server:  node server.js
 
+3. Open your browser and navigate to: http://localhost:3000
 
-3. Upload a .torrent file and click "Start Download"
+4. Upload a .torrent file and click "Start Download"
 
 ## How to Use
 
@@ -158,9 +159,6 @@ Contributions are welcome. Please follow these steps:
 4. Test thoroughly
 5. Submit a pull request
 
-## License
-
-MIT License - Feel free to use this project for learning or commercial purposes.
 
 ## Author
 
